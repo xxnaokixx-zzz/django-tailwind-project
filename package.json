@@ -1,0 +1,12 @@
+{
+  "name": "django-tailwind-project",
+  "version": "1.0.0",
+  "description": "Django + Tailwind CSS Project",
+  "scripts": {
+    "build:css": "tailwindcss -i ./static/src/input.css -o ./static/css/output.css --minify",
+    "watch:css": "tailwindcss -i ./static/src/input.css -o ./static/css/output.css --watch"
+  },
+  "devDependencies": {
+    "tailwindcss": "^3.3.0"
+  }
+} 
